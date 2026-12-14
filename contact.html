@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>contact as</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="MOTAK INK - Home">
+        <img src="logo.jpeg" alt="Motak INK">
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" >Home</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main class="contact-page">
+
+<div class="contact-card">
+
+<h1>Order Your Design</h1>
+
+<form action="terimakasih.html" method="GET">
+
+    <div class="form-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama"
+        placeholder="Masukkan nama lengkap" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email"
+        placeholder="nama@email.com" required>
+    </div>
+
+    <div class="form-group">
+        <label for="telepon">Nomor WhatsApp</label>
+        <input type="tel" id="telepon" name="telepon"
+        placeholder="08xxxxxxxxxx" required>
+    </div>
+
+    <div class="form-group">
+        <label>Pilih Jenis Jasa Desain</label>
+
+        <div class="design-options">
+
+            <div class="design-option">
+                <input type="radio" id="logo"
+                name="jenis_desain" value="Logo Design" required>
+                <label for="logo">
+                    <img src="img/desain3.jpeg" alt="">
+                    <span>Logo Design</span>
+                </label>
+            </div>
+
+            <div class="design-option">
+                <input type="radio" id="poster"
+                name="jenis_desain" value="Poster Design">
+                <label for="poster">
+                    <img src="img/port1.jpeg" alt="">
+                    <span>Poster Design</span>
+                </label>
+            </div>
+
+            <div class="design-option">
+                <input type="radio" id="sosmed"
+                name="jenis_desain" value="Artwork Band">
+                <label for="sosmed">
+                    <img src="img/port2.jpeg" alt="">
+                    <span>Artwork Band</span>
+                </label>
+            </div>
+
+            <div class="design-option">
+                <input type="radio" id="packaging"
+                name="jenis_desain" value="Logo UMKM">
+                <label for="packaging">
+                   <img src="img/desain1.jpeg" alt="">
+                    <span>Logo UMKM</span>
+                </label>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="form-group">
+        <label for="paket">Pilih Paket Desain</label>
+        <select id="paket" name="paket" required>
+            <option value="">-- Pilih Paket --</option>
+            <option value="Basic">Basic</option>
+            <option value="Standard">Standard</option>
+            <option value="Premium">Premium</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="deadline">Deadline Pengerjaan</label>
+        <input type="date" id="deadline" name="deadline" required>
+    </div>
+
+    <div class="form-group">
+        <label for="deskripsi">Deskripsi Pesanan</label>
+        <textarea id="deskripsi" name="deskripsi"
+        placeholder="Jelaskan konsep desain, warna, referensi, atau kebutuhan Anda..."
+        required></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">
+        Kirim Pesanan →
+    </button>
+
+</form>
+</div>
+</main>
+
+ <main class="contact-page">
+    <div class="contact-card">
+      <h1>Contact Info</h1>
+      <p>Alamat: jl diponegoro batu malang</p>
+      <p>Telepon: <a href="tel:+621217036018">+6281217036018</a></p>
+      <p>Email: <a href="motak.ink@gmail.com">motak.ink@gmail.com</a></p>
+    </div>
+  </main>
+
+<footer>
+    © 2026 | Motak.ink
+</footer>
+
+</body>
+</html>
